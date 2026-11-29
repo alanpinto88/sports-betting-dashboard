@@ -1,35 +1,21 @@
 {
-  "captured_at": "2026-11-28T23:54:03.268726+00:00",
+  "captured_at": "2026-11-29T14:15:57.890015+00:00",
   "diagnostics": {
     "books_total": 9,
-    "evaluated_prices": 234,
-    "events_total": 15,
+    "evaluated_prices": 36,
+    "events_total": 2,
     "minimum_reference_books": 3,
-    "quotes_total": 246,
-    "reason": "Market-relative review flags passed the screening threshold; prices require independent verification.",
+    "quotes_total": 36,
+    "reason": "Eligible comparisons were evaluated, but none passed the 2% market-relative review threshold.",
     "review_threshold_pct": 2.0,
     "sport_quote_counts": {
-      "icehockey_nhl": 246
+      "icehockey_nhl": 36
     }
   },
   "disclaimer": "Snapshot only; not live streaming odds, not verified profitable EV, and not betting advice.",
   "feed_version": 1,
   "kind": "recent_market_review",
-  "review_count": 1,
-  "signals": [
-    {
-      "american_price": 225,
-      "bookmaker": "betrivers",
-      "captured_at": "2026-11-28T23:54:03.268726Z",
-      "event_id": "2e9a7d84e410bdc748e3ae873274abe8",
-      "market": "h2h",
-      "market_proxy_ev_pct": 2.45,
-      "matchup": "Minnesota Wild @ Chicago Blackhawks",
-      "reference_books": 8,
-      "reference_probability": 0.31523,
-      "selection": "Chicago Blackhawks",
-      "sport": "icehockey_nhl"
-    }
-  ],
+  "review_count": 0,
+  "signals": [],
   "source": "the-odds-api-v4"
 }
