@@ -1,61 +1,21 @@
 {
-  "captured_at": "2026-12-05T23:54:36.390823+00:00",
+  "captured_at": "2026-12-06T14:13:26.589322+00:00",
   "diagnostics": {
     "books_total": 9,
-    "evaluated_prices": 226,
-    "events_total": 13,
+    "evaluated_prices": 108,
+    "events_total": 6,
     "minimum_reference_books": 3,
-    "quotes_total": 226,
-    "reason": "Market-relative review flags passed the screening threshold; prices require independent verification.",
+    "quotes_total": 108,
+    "reason": "Eligible comparisons were evaluated, but none passed the 2% market-relative review threshold.",
     "review_threshold_pct": 2.0,
     "sport_quote_counts": {
-      "icehockey_nhl": 226
+      "icehockey_nhl": 108
     }
   },
   "disclaimer": "Snapshot only; not live streaming odds, not verified profitable EV, and not betting advice.",
   "feed_version": 1,
   "kind": "recent_market_review",
-  "review_count": 3,
-  "signals": [
-    {
-      "american_price": 153,
-      "bookmaker": "bovada",
-      "captured_at": "2026-12-05T23:54:36.390823Z",
-      "event_id": "6d3f9778321f30aca5cbf1682c7967f5",
-      "market": "h2h",
-      "market_proxy_ev_pct": 2.6,
-      "matchup": "Colorado Avalanche @ New York Rangers",
-      "reference_books": 8,
-      "reference_probability": 0.40553,
-      "selection": "New York Rangers",
-      "sport": "icehockey_nhl"
-    },
-    {
-      "american_price": 230,
-      "bookmaker": "betrivers",
-      "captured_at": "2026-12-05T23:54:36.390823Z",
-      "event_id": "61e8f0aa571c9388ce40cbe7af43b54b",
-      "market": "h2h",
-      "market_proxy_ev_pct": 2.53,
-      "matchup": "Toronto Maple Leafs @ Carolina Hurricanes",
-      "reference_books": 8,
-      "reference_probability": 0.31069,
-      "selection": "Toronto Maple Leafs",
-      "sport": "icehockey_nhl"
-    },
-    {
-      "american_price": 180,
-      "bookmaker": "betrivers",
-      "captured_at": "2026-12-05T23:54:36.390823Z",
-      "event_id": "445739ead4aa8b65c0b90c9f6d47b0c6",
-      "market": "h2h",
-      "market_proxy_ev_pct": 2.06,
-      "matchup": "Philadelphia Flyers @ Minnesota Wild",
-      "reference_books": 8,
-      "reference_probability": 0.36449,
-      "selection": "Philadelphia Flyers",
-      "sport": "icehockey_nhl"
-    }
-  ],
+  "review_count": 0,
+  "signals": [],
   "source": "the-odds-api-v4"
 }
