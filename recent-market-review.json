@@ -1,35 +1,21 @@
 {
-  "captured_at": "2026-12-07T14:33:37.109972+00:00",
+  "captured_at": "2026-12-08T00:05:46.477417+00:00",
   "diagnostics": {
     "books_total": 9,
-    "evaluated_prices": 72,
-    "events_total": 4,
+    "evaluated_prices": 196,
+    "events_total": 13,
     "minimum_reference_books": 3,
-    "quotes_total": 72,
-    "reason": "Market-relative review flags passed the screening threshold; prices require independent verification.",
+    "quotes_total": 196,
+    "reason": "Eligible comparisons were evaluated, but none passed the 2% market-relative review threshold.",
     "review_threshold_pct": 2.0,
     "sport_quote_counts": {
-      "icehockey_nhl": 72
+      "icehockey_nhl": 196
     }
   },
   "disclaimer": "Snapshot only; not live streaming odds, not verified profitable EV, and not betting advice.",
   "feed_version": 1,
   "kind": "recent_market_review",
-  "review_count": 1,
-  "signals": [
-    {
-      "american_price": 260,
-      "bookmaker": "betmgm",
-      "captured_at": "2026-12-07T14:33:37.109972Z",
-      "event_id": "573d9b8ae3e2f618032243b97266ea81",
-      "market": "h2h",
-      "market_proxy_ev_pct": 2.26,
-      "matchup": "Washington Capitals @ Vancouver Canucks",
-      "reference_books": 8,
-      "reference_probability": 0.28405,
-      "selection": "Vancouver Canucks",
-      "sport": "icehockey_nhl"
-    }
-  ],
+  "review_count": 0,
+  "signals": [],
   "source": "the-odds-api-v4"
 }
