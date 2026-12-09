@@ -1,15 +1,15 @@
 {
-  "captured_at": "2026-12-08T14:28:42.023262+00:00",
+  "captured_at": "2026-12-09T00:12:51.492773+00:00",
   "diagnostics": {
     "books_total": 9,
-    "evaluated_prices": 180,
-    "events_total": 10,
+    "evaluated_prices": 156,
+    "events_total": 13,
     "minimum_reference_books": 3,
-    "quotes_total": 180,
+    "quotes_total": 220,
     "reason": "Eligible comparisons were evaluated, but none passed the 2% market-relative review threshold.",
     "review_threshold_pct": 2.0,
     "sport_quote_counts": {
-      "icehockey_nhl": 180
+      "icehockey_nhl": 220
     }
   },
   "disclaimer": "Snapshot only; not live streaming odds, not verified profitable EV, and not betting advice.",
