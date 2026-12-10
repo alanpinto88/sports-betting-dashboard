@@ -1,21 +1,35 @@
 {
-  "captured_at": "2026-12-10T00:22:08.950550+00:00",
+  "captured_at": "2026-12-10T15:00:07.015964+00:00",
   "diagnostics": {
     "books_total": 9,
-    "evaluated_prices": 228,
-    "events_total": 14,
+    "evaluated_prices": 198,
+    "events_total": 11,
     "minimum_reference_books": 3,
-    "quotes_total": 242,
-    "reason": "Eligible comparisons were evaluated, but none passed the 2% market-relative review threshold.",
+    "quotes_total": 198,
+    "reason": "Market-relative review flags passed the screening threshold; prices require independent verification.",
     "review_threshold_pct": 2.0,
     "sport_quote_counts": {
-      "icehockey_nhl": 242
+      "icehockey_nhl": 198
     }
   },
   "disclaimer": "Snapshot only; not live streaming odds, not verified profitable EV, and not betting advice.",
   "feed_version": 1,
   "kind": "recent_market_review",
-  "review_count": 0,
-  "signals": [],
+  "review_count": 1,
+  "signals": [
+    {
+      "american_price": 260,
+      "bookmaker": "betmgm",
+      "captured_at": "2026-12-10T15:00:07.015964Z",
+      "event_id": "456ee3d3fa53a44da6a036690af83fd9",
+      "market": "h2h",
+      "market_proxy_ev_pct": 4.24,
+      "matchup": "Nashville Predators @ Vancouver Canucks",
+      "reference_books": 8,
+      "reference_probability": 0.28955,
+      "selection": "Vancouver Canucks",
+      "sport": "icehockey_nhl"
+    }
+  ],
   "source": "the-odds-api-v4"
 }
