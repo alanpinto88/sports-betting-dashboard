@@ -1,59 +1,33 @@
 {
-  "captured_at": "2026-12-11T00:18:28.423168+00:00",
+  "captured_at": "2026-12-11T14:56:30.959133+00:00",
   "diagnostics": {
     "books_total": 9,
-    "evaluated_prices": 116,
-    "events_total": 15,
+    "evaluated_prices": 72,
+    "events_total": 4,
     "minimum_reference_books": 3,
-    "quotes_total": 242,
+    "quotes_total": 72,
     "reason": "Market-relative review flags passed the screening threshold; prices require independent verification.",
     "review_threshold_pct": 2.0,
     "sport_quote_counts": {
-      "icehockey_nhl": 242
+      "icehockey_nhl": 72
     }
   },
   "disclaimer": "Snapshot only; not live streaming odds, not verified profitable EV, and not betting advice.",
   "feed_version": 1,
   "kind": "recent_market_review",
-  "review_count": 3,
+  "review_count": 1,
   "signals": [
     {
-      "american_price": 335,
-      "bookmaker": "betrivers",
-      "captured_at": "2026-12-11T00:18:28.423168Z",
+      "american_price": 350,
+      "bookmaker": "betmgm",
+      "captured_at": "2026-12-11T14:56:30.959133Z",
       "event_id": "c2118d4a94590da00a033fa52ad00cf5",
       "market": "h2h",
-      "market_proxy_ev_pct": 3.57,
+      "market_proxy_ev_pct": 3.88,
       "matchup": "New York Islanders @ Carolina Hurricanes",
-      "reference_books": 7,
-      "reference_probability": 0.2381,
+      "reference_books": 8,
+      "reference_probability": 0.23084,
       "selection": "New York Islanders",
-      "sport": "icehockey_nhl"
-    },
-    {
-      "american_price": 143,
-      "bookmaker": "lowvig",
-      "captured_at": "2026-12-11T00:18:28.423168Z",
-      "event_id": "2710c71fe10ea21bfbc69e8c247a63fb",
-      "market": "h2h",
-      "market_proxy_ev_pct": 2.05,
-      "matchup": "St Louis Blues @ Utah Mammoth",
-      "reference_books": 8,
-      "reference_probability": 0.41996,
-      "selection": "St Louis Blues",
-      "sport": "icehockey_nhl"
-    },
-    {
-      "american_price": 143,
-      "bookmaker": "betonlineag",
-      "captured_at": "2026-12-11T00:18:28.423168Z",
-      "event_id": "2710c71fe10ea21bfbc69e8c247a63fb",
-      "market": "h2h",
-      "market_proxy_ev_pct": 2.05,
-      "matchup": "St Louis Blues @ Utah Mammoth",
-      "reference_books": 8,
-      "reference_probability": 0.41996,
-      "selection": "St Louis Blues",
       "sport": "icehockey_nhl"
     }
   ],
