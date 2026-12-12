@@ -1,35 +1,21 @@
 {
-  "captured_at": "2026-12-11T14:56:30.959133+00:00",
+  "captured_at": "2026-12-12T00:12:09.014227+00:00",
   "diagnostics": {
     "books_total": 9,
-    "evaluated_prices": 72,
-    "events_total": 4,
+    "evaluated_prices": 192,
+    "events_total": 17,
     "minimum_reference_books": 3,
-    "quotes_total": 72,
-    "reason": "Market-relative review flags passed the screening threshold; prices require independent verification.",
+    "quotes_total": 240,
+    "reason": "Eligible comparisons were evaluated, but none passed the 2% market-relative review threshold.",
     "review_threshold_pct": 2.0,
     "sport_quote_counts": {
-      "icehockey_nhl": 72
+      "icehockey_nhl": 240
     }
   },
   "disclaimer": "Snapshot only; not live streaming odds, not verified profitable EV, and not betting advice.",
   "feed_version": 1,
   "kind": "recent_market_review",
-  "review_count": 1,
-  "signals": [
-    {
-      "american_price": 350,
-      "bookmaker": "betmgm",
-      "captured_at": "2026-12-11T14:56:30.959133Z",
-      "event_id": "c2118d4a94590da00a033fa52ad00cf5",
-      "market": "h2h",
-      "market_proxy_ev_pct": 3.88,
-      "matchup": "New York Islanders @ Carolina Hurricanes",
-      "reference_books": 8,
-      "reference_probability": 0.23084,
-      "selection": "New York Islanders",
-      "sport": "icehockey_nhl"
-    }
-  ],
+  "review_count": 0,
+  "signals": [],
   "source": "the-odds-api-v4"
 }
