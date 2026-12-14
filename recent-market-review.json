@@ -1,21 +1,35 @@
 {
-  "captured_at": "2026-12-14T00:11:27.306256+00:00",
+  "captured_at": "2026-12-14T15:07:07.689824+00:00",
   "diagnostics": {
     "books_total": 9,
-    "evaluated_prices": 108,
-    "events_total": 8,
+    "evaluated_prices": 90,
+    "events_total": 5,
     "minimum_reference_books": 3,
-    "quotes_total": 134,
-    "reason": "Eligible comparisons were evaluated, but none passed the 2% market-relative review threshold.",
+    "quotes_total": 90,
+    "reason": "Market-relative review flags passed the screening threshold; prices require independent verification.",
     "review_threshold_pct": 2.0,
     "sport_quote_counts": {
-      "icehockey_nhl": 134
+      "icehockey_nhl": 90
     }
   },
   "disclaimer": "Snapshot only; not live streaming odds, not verified profitable EV, and not betting advice.",
   "feed_version": 1,
   "kind": "recent_market_review",
-  "review_count": 0,
-  "signals": [],
+  "review_count": 1,
+  "signals": [
+    {
+      "american_price": 195,
+      "bookmaker": "bovada",
+      "captured_at": "2026-12-14T15:07:07.689824Z",
+      "event_id": "7ba233f382e63016355e276684b26426",
+      "market": "h2h",
+      "market_proxy_ev_pct": 4.54,
+      "matchup": "Vancouver Canucks @ San Jose Sharks",
+      "reference_books": 8,
+      "reference_probability": 0.35437,
+      "selection": "Vancouver Canucks",
+      "sport": "icehockey_nhl"
+    }
+  ],
   "source": "the-odds-api-v4"
 }
