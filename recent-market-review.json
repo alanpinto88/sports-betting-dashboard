@@ -1,21 +1,35 @@
 {
-  "captured_at": "2026-12-17T03:15:14.136829+00:00",
+  "captured_at": "2026-12-17T18:26:39.323554+00:00",
   "diagnostics": {
     "books_total": 9,
-    "evaluated_prices": 138,
-    "events_total": 12,
+    "evaluated_prices": 252,
+    "events_total": 16,
     "minimum_reference_books": 3,
-    "quotes_total": 168,
-    "reason": "Eligible comparisons were evaluated, but none passed the 2% market-relative review threshold.",
+    "quotes_total": 252,
+    "reason": "Market-relative review flags passed the screening threshold; prices require independent verification.",
     "review_threshold_pct": 2.0,
     "sport_quote_counts": {
-      "icehockey_nhl": 168
+      "icehockey_nhl": 252
     }
   },
   "disclaimer": "Snapshot only; not live streaming odds, not verified profitable EV, and not betting advice.",
   "feed_version": 1,
   "kind": "recent_market_review",
-  "review_count": 0,
-  "signals": [],
+  "review_count": 1,
+  "signals": [
+    {
+      "american_price": 180,
+      "bookmaker": "betrivers",
+      "captured_at": "2026-12-17T18:26:39.323554Z",
+      "event_id": "0560a52a2b43f4c42160cde3fcf278ab",
+      "market": "h2h",
+      "market_proxy_ev_pct": 3.68,
+      "matchup": "Anaheim Ducks @ Minnesota Wild",
+      "reference_books": 6,
+      "reference_probability": 0.37027,
+      "selection": "Anaheim Ducks",
+      "sport": "icehockey_nhl"
+    }
+  ],
   "source": "the-odds-api-v4"
 }
