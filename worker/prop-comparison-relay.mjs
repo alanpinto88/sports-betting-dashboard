@@ -87,11 +87,11 @@ export default {
         });
         if(!upstream.ok)return json({ok:false,status:'demo_provider_http_error',providerHttpStatus:upstream.status,is_demo:true},502,headers);
         const payload=await upstream.json();
-        const rows=(Array.isArray(payload?.data)?payload.data:[]).slice(0,20).map(p=>({
+        const rows=(Array.isArray(payload?.data)?payload.data:[]).filter(p=>p?.is_demo===true&&p?.league===league).slice(0,20).map(p=>({
           player:String(p?.player?.name||''),team:String(p?.player?.team||''),
           opponent:String(p?.event?.opponent||''),league:String(p?.league||league),
           stat:String(p?.market?.stat||''),period:String(p?.market?.period||''),
-          line:Number.isFinite(Number(p?.line))?Number(p.line):null,
+          line:typeof p?.line==='number'&&Number.isFinite(p.line)&&p.line>=0?p.line:null,
           starts_at:p?.event?.starts_at||null,
           is_demo:true
         })).filter(p=>p.player&&p.stat&&p.line!==null);
